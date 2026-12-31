@@ -1,0 +1,27 @@
+patient_id,subtype,age,deceased
+P01,classical,68,1
+P02,Classical,57,0
+P03,basal,,0
+P04,classical,64,1
+P05,classical,66,
+P06,basal,59,0
+P07,CLASSICAL,70,0
+P08,basal,82,1
+P09,classical,,0
+P10,classical,64,0
+P06,basal,59,0
+P11,classical,63,0
+P12,classical,77,
+P13,basal,55,1
+P14, classical,72,1
+P15,basal,77,1
+P16,classical,51,0
+P17,classical,57,0
+P18,basal ,79,1
+P19,basal,79,0
+P20,classical,76,
+P21,classical,54,1
+P22,classical,60,0
+P23,basal,79,1
+P24,basal,70,1
+P14, classical,72,1
